@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DARK CLIENT — Minecraft client project">
+<title>DARK CLIENT</title>
+<style>
+:root{color-scheme:dark;--bg:#090812;--panel:#141122;--purple:#9b5cff;--pink:#d65cff;--muted:#aaa3bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#3b1765 0%,transparent 48%),var(--bg);color:#f7f2ff;font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px max(6vw,22px);border-bottom:1px solid #ffffff14}
+.logo{font-weight:900;letter-spacing:3px}.logo span{color:var(--purple)}
+nav a{color:#c9bfdc;text-decoration:none;margin-left:22px;font-size:14px}
+main{max-width:1080px;margin:auto;padding:80px 24px 50px;text-align:center}
+.tag{display:inline-block;border:1px solid #a76aff66;color:#d5baff;padding:6px 12px;border-radius:30px;font-size:12px;letter-spacing:1.5px}
+h1{font-size:clamp(48px,9vw,88px);line-height:1;margin:24px 0 16px;letter-spacing:-4px}
+h1 span{color:var(--purple);text-shadow:0 0 35px #9b5cff66}
+.lead{max-width:620px;margin:0 auto;color:var(--muted);font-size:18px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:32px 0}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:750}
+.primary{background:linear-gradient(110deg,#8a42ef,#c04de9);color:white;box-shadow:0 8px 35px #8a42ef44}
+.secondary{border:1px solid #ffffff2b;color:#eee}
+.notice{max-width:650px;margin:30px auto 0;padding:15px 18px;background:#171326;border:1px solid #ffffff18;border-radius:12px;color:#c5bdd3;font-size:14px}
+section{max-width:1080px;margin:20px auto;padding:30px 24px}
+h2{font-size:28px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:linear-gradient(145deg,#171326,#100e1b);border:1px solid #ffffff16;border-radius:15px;padding:20px}
+.card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted);font-size:14px}
+footer{text-align:center;padding:35px 20px;color:#827b91;border-top:1px solid #ffffff12;font-size:13px}
+@media(max-width:600px){nav{display:none}main{padding-top:60px}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header><div class="logo">DARK<span>CLIENT</span></div><nav><a href="#features">Возможности</a><a href="#download">Скачать</a></nav></header>
+<main>
+<div class="tag">MINECRAFT CLIENT PROJECT</div>
+<h1>DARK <span>CLIENT</span></h1>
+<p class="lead">Тёмный стиль. Удобный интерфейс. Настраиваемые инструменты для Minecraft.</p>
+<div class="actions"><a class="btn primary" href="#download">Скачать</a><a class="btn secondary" href="#features">Возможности</a></div>
+<div class="notice">Проект находится в разработке. Установочный файл клиента пока не добавлен — кнопка загрузки станет активной после появления проверенной сборки.</div>
+</main>
+<section id="features">
+<h2>Возможности проекта</h2>
+<div class="grid">
+<div class="card"><h3>ClickGUI</h3><p>Управление функциями через настраиваемое меню.</p></div>
+<div class="card"><h3>HUD</h3><p>Информационные элементы и настройка отображения.</p></div>
+<div class="card"><h3>Keystrokes</h3><p>Отображение нажатий клавиш.</p></div>
+<div class="card"><h3>CPS Counter</h3><p>Счётчик кликов в секунду.</p></div>
+<div class="card"><h3>Fullbright</h3><p>Настройка яркости изображения.</p></div>
+<div class="card"><h3>Target HUD</h3><p>Информационная панель цели.</p></div>
+</div>
+</section>
+<section id="download">
+<h2>Загрузка</h2>
+<div class="card"><h3>DARK CLIENT — сборка ещё не готова</h3><p>Здесь будет размещён проверенный файл .jar и инструкция по установке. Не скачивайте файлы DARK CLIENT со сторонних сайтов, пока официальная сборка не опубликована.</p></div>
+</section>
+<footer>© 2027 DARK CLIENT · Неофициальный проект сообщества Minecraft. Не связан с Mojang или Microsoft.</footer>
+</body>
+</html>
